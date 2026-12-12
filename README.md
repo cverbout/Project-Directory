@@ -1,12 +1,12 @@
 # Chase Verbout - Project Directory
 
-Welcome to my GitHub Project Directory! I am Chase Verbout, an aspiring computer scientist pursuing a Master's degree in Computer Science. My passion lies at the intersection of technology and innovation, where I have honed my skills in Machine Learning, Full Stack Development, Robotics, Game Development, and C/C++ programming. This portfolio showcases a range of projects that reflect my expertise and interests in these areas.
+C++/Linux engineer at Siemens EDA. Former NASA Langley robotics simulation intern. Building a rover to explore autonomous navigation.
 
 ## About Me
 
-I am a soon-to-be graduate from Portland State University, where I specialized in AI / Machine Learning and Software Development. My academic journey has been marked by a deep engagement with cutting-edge technologies and a commitment to practical problem-solving. I am particularly fascinated by the potential of artificial intelligence and robotics to transform our world. 
+I’m Chase, a software engineer at Siemens EDA. I spent two years developing and debugging C++ software on Linux for Calibre, a chip design tool. I now build tools that help our team track performance and catch regressions.
 
-In addition to my technical skills, I pride myself on my ability to work collaboratively in teams, think critically under pressure, and communicate complex ideas effectively. 
+At NASA Langley, I used Python and PyBullet to test how accurately a simulator modeled robotic arms for in-space assembly. My current project is an exploration rover, starting with a simulation of how wheel speeds affect its motion. Long term, I want to build robots that can navigate and map outdoor environments.
 
 ## Projects
 
